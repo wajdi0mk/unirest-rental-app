@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#f6e3c5"/>
+  <rect y="280" width="640" height="80" fill="#b98a62"/>
+  <rect x="60" y="50" width="200" height="60" rx="4" fill="#ffffff"/>
+  <rect x="158" y="50" width="4" height="60" fill="#d8d2c4"/>
+  <rect x="60" y="190" width="200" height="110" fill="#0f766e"/>
+  <rect x="50" y="178" width="220" height="14" rx="4" fill="#f7f4ec"/>
+  <rect x="158" y="200" width="4" height="92" fill="#0b5750"/>
+  <rect x="90" y="150" width="44" height="28" rx="6" fill="#e0734f"/>
+  <rect x="340" y="60" width="90" height="110" rx="6" fill="#ffffff"/>
+  <rect x="349" y="69" width="72" height="92" fill="#8fc9e8"/>
+  <rect x="350" y="215" width="230" height="75" rx="18" fill="#e0734f"/>
+  <rect x="335" y="240" width="40" height="60" rx="14" fill="#c95f3d"/>
+  <rect x="555" y="240" width="40" height="60" rx="14" fill="#c95f3d"/>
+  <rect x="515" y="60" width="4" height="60" fill="#7a5237"/>
+  <path d="M490 150 L502 115 H532 L544 150 Z" fill="#f0b94b"/>
+</svg>
