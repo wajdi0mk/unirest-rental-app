@@ -6,6 +6,11 @@ export function getMongoUri() {
   if (!uri) {
     throw new Error("MONGODB_URI is missing. Copy .env.example to .env.local and fill it in.");
   }
+  // Atlas gives an address without a database name. MongoDB would then silently
+  // use a database called "test".
+  if (!/^mongodb(\+srv)?:\/\/[^/]+\/[^/?]+/.test(uri)) {
+    throw new Error("MONGODB_URI has no database name. Add it after the host: ...mongodb.net/unirent?...");
+  }
   return uri;
 }
 

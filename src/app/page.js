@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Suspense } from "react";
 import { ListingCard } from "@/components/ListingCard";
 import { ListingFilters } from "@/components/ListingFilters";
@@ -31,9 +32,20 @@ async function ListingResults({ filters }) {
   const listings = await findListings(filters);
 
   if (listings.length === 0) {
-    return (
+    const hasFilters = Boolean(filters.city || filters.maxRent);
+    return hasFilters ? (
       <StatusMessage title="No listings found">
         <p>Try another city or a higher maximum rent.</p>
+      </StatusMessage>
+    ) : (
+      <StatusMessage title="No listings yet">
+        <p>
+          Be the first to{" "}
+          <Link href="/listings/new" className="text-primary underline">
+            post a listing
+          </Link>
+          .
+        </p>
       </StatusMessage>
     );
   }
