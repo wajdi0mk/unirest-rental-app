@@ -145,6 +145,7 @@ try {
     })),
   );
 
+  console.log(`Database: ${db.databaseName}`); // "test" means the name is missing from MONGODB_URI
   console.log(`Added ${newUsers.length} users, ${newListings.length} listings and ${demoMessages.length} messages.`);
   console.log(`Log in with SEED_PASSWORD as: ${emails.join(", ")}`);
 } finally {
